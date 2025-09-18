@@ -57,51 +57,103 @@ const PrivacyPolicy = () => {
           className="leading-relaxed whitespace-pre-wrap"
           style={{ fontFamily: "sans-serif" }}
         >
-          {`Last Updated: 2023-08-25
+          {`Last Updated: ${new Date().toLocaleDateString()}
 
-Thank you for visiting ShipFast ("we," "us," or "our"). This Privacy Policy outlines how we collect, use, and protect your personal and non-personal information when you use our website located at https://shipfa.st (the "Website").
+Thank you for using Fun Certificate Generator ("we," "us," or "our"). This Privacy Policy explains how we handle your information when you use our certificate generation service.
 
-By accessing or using the Website, you agree to the terms of this Privacy Policy. If you do not agree with the practices described in this policy, please do not use the Website.
+By using our Service, you agree to this Privacy Policy. If you do not agree, please do not use the Service.
 
-1. Information We Collect
+1. Our Privacy-First Approach
 
-1.1 Personal Data
+Fun Certificate Generator is designed with privacy in mind. We are a STATELESS application, which means:
 
-We collect the following personal information from you:
+- We do NOT store your personal information
+- We do NOT keep your certificate data
+- We do NOT create user accounts
+- We do NOT maintain databases of user information
 
-Name: We collect your name to personalize your experience and communicate with you effectively.
-Email: We collect your email address to send you important information regarding your orders, updates, and communication.
-Payment Information: We collect payment details to process your orders securely. However, we do not store your payment information on our servers. Payments are processed by trusted third-party payment processors.
+2. Information We Process (But Don't Store)
 
-1.2 Non-Personal Data
+When you create a certificate, we temporarily process:
 
-We may use web cookies and similar technologies to collect non-personal information such as your IP address, browser type, device information, and browsing patterns. This information helps us to enhance your browsing experience, analyze trends, and improve our services.
+- Names (recipient and issuer)
+- Certificate titles and reasons
+- Email addresses (only for immediate sending)
+- Selected dates and languages
 
-2. Purpose of Data Collection
+IMPORTANT: This information is processed only for immediate certificate generation and email sending. It is NOT stored anywhere after processing.
 
-We collect and use your personal data for the sole purpose of order processing. This includes processing your orders, sending order confirmations, providing customer support, and keeping you updated about the status of your orders.
+3. Email Handling
 
-3. Data Sharing
+If you choose to send a certificate via email:
+- We use this information only to send the certificate
+- Email addresses are not stored after sending
+- We use Resend as our email service provider
+- The recipient's email is used only for the single email transmission
 
-We do not share your personal data with any third parties except as required for order processing (e.g., sharing your information with payment processors). We do not sell, trade, or rent your personal information to others.
+4. Rate Limiting and IP Addresses
 
-4. Children's Privacy
+To prevent abuse, we implement rate limiting based on IP addresses:
+- We temporarily track IP addresses for rate limiting (5 certificates per hour)
+- This data is not permanently stored
+- No personal information is associated with IP addresses
+- Rate limiting data is automatically cleared
 
-ShipFast is not intended for children under the age of 13. We do not knowingly collect personal information from children. If you are a parent or guardian and believe that your child has provided us with personal information, please contact us at the email address provided below.
+5. Data We Do NOT Collect
 
-5. Updates to the Privacy Policy
+We do not collect:
+- Persistent user accounts
+- Personal profiles
+- Browsing history
+- Location data beyond IP-based rate limiting
+- Payment information (service is free)
+- Tracking cookies for advertising
 
-We may update this Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. Any updates will be posted on this page, and we may notify you via email about significant changes.
+6. Third-Party Services
 
-6. Contact Information
+We use:
+- Resend for email delivery (they have their own privacy policy)
+- No analytics or tracking services
+- No advertising networks
+- No social media integrations
 
-If you have any questions, concerns, or requests related to this Privacy Policy, you can contact us at:
+7. Data Retention
 
-Email: marc@shipfa.st
+- Certificate data: NOT STORED (deleted immediately after processing)
+- Email addresses: NOT STORED (used only for immediate sending)
+- Rate limiting data: Automatically expires after 1 hour
+- No long-term data retention
 
-For all other inquiries, please visit our Contact Us page on the Website.
+8. Your Rights
 
-By using ShipFast, you consent to the terms of this Privacy Policy.`}
+Since we don't store your data, there's no personal data to:
+- Access
+- Modify
+- Delete
+- Port
+
+Your privacy is protected by design through our stateless architecture.
+
+9. Children's Privacy
+
+Our service processes only the information provided for certificate generation. We do not collect personal information from children or anyone else for storage.
+
+10. Security
+
+While we don't store data, we protect the temporary processing of your information through:
+- Secure HTTPS connections
+- Input sanitization and validation
+- Rate limiting to prevent abuse
+
+11. Changes to This Policy
+
+We may update this Privacy Policy. Since we don't store user data, we cannot notify users directly of changes. Please check this page periodically.
+
+12. Contact
+
+For questions about this Privacy Policy, please open an issue on our GitHub repository.
+
+REMEMBER: This service is designed for entertainment only. Certificates have no legal value and should not contain sensitive information.`}
         </pre>
       </div>
     </main>

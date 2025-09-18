@@ -392,4 +392,42 @@ npm run build
 4. Missing environment variables
 5. Tailwind CSS configuration errors
 
+# Requisiti per l’Applicazione di Generazione “Certificati Scherzo”
+
+## Requisiti Funzionali
+- Permettere la compilazione di un modulo con campi: nome destinatario, nome emittente, titolo certificato, testo motivo, data, lingua.
+- Mostrare un’anteprima del certificato prima della generazione e dell’invio.
+- Generare un PDF a singola pagina con i dati inseriti e un watermark visibile che dichiari la natura non ufficiale del documento.
+- Consentire il download diretto del PDF generato.
+- Offrire l’opzione di invio del certificato via email al destinatario, con oggetto e corpo predefiniti/modificabili.
+- Richiedere esplicitamente conferma del consenso quando l’utente invia il certificato a terzi.
+- Evidenziare chiaramente, nel PDF e nelle email, la dicitura che si tratta di un documento per divertimento senza valore legale.
+- Consentire la selezione di template grafici e lingua.
+- Validare e sanitizzare i dati inseriti (lunghezza massima, caratteri ammessi).
+- Fornire un meccanismo di cancellazione/rimozione dei dati personali su richiesta.
+- Registrare gli eventi di creazione e invio (timestamp, destinatario, stato, consenso).
+
+## Requisiti Non Tecnici
+- Obbligo di inserire dicitura ben visibile: **“NOT A REAL CERTIFICATE — SOLO PER DIVERTIMENTO / NOT AN OFFICIAL DOCUMENT”**.
+- Divieto di utilizzo di simboli, loghi o stemmi ufficiali che possano generare confusione con certificati reali.
+- Obbligo per l’utente di confermare il consenso del destinatario prima di un invio via email.
+- Comunicazione trasparente sui tempi di conservazione dei dati e possibilità di richiederne la cancellazione.
+- Presenza di Privacy Policy e Termini di Servizio chiari e accessibili nell’interfaccia.
+- Adozione di misure anti-abuso (limiti d’uso, segnalazioni, blocchi in caso di abusi).
+- Inserimento di una clausola di responsabilità che chiarisca che l’app non è responsabile di usi impropri.
+- Conferma esplicita da parte dell’utente tramite checkbox (“solo per divertimento / consenso”) prima dell’invio.
+- Accesso amministrativo limitato e tracciato, con responsabilità chiara sulla gestione dei dati.
+- Email inviate con corpo che ribadisce la natura scherzosa e non ufficiale del documento.
+- Processo documentato per la gestione di richieste di rimozione dati, incidenti e retention log.
+- Linee guida sui contenuti: divieto di template che promuovano odio, diffamazione o attività illegali.
+- Elimina tutte le landing page etc, considera che la pagina e' una one page app gratuita dove ti permettete di scrivere il nome del tuo amico, la sua email ed il bottone per generare il certificato.
+
+## Checklist Rapida
+- [ ] Dicitura “solo per divertimento” presente in PDF, anteprima ed email.
+- [ ] Termini di Servizio e Privacy Policy pubblicati e linkati.
+- [ ] Consenso esplicito per invii a terzi.
+- [ ] Policy anti-abuso e canale di segnalazione attivi.
+- [ ] Procedura per cancellazione dati e retention definita.
+- [ ] Linee guida sui contenuti approvate.
+
 Remember: This project uses the latest versions of all technologies, so always follow the patterns shown above for compatibility and best practices. 
