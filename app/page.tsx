@@ -19,10 +19,10 @@ export default function Page() {
     recipientName: "",
     recipientEmail: "",
     issuerName: "",
-    certificateTitle: "Fuffa Guru Certificato",
-    reason: "Dubai is only the first step",
+    certificateTitle: "Fuffa Guru Certificate",
+    reason: "Has made more than 10k per month, has bought a rolex and 2 lambos",
     date: new Date().toISOString().split("T")[0],
-    language: "it",
+    language: "en",
     template: "classic",
   });
 
@@ -34,7 +34,7 @@ export default function Page() {
   const translations = {
     en: {
       title: "Certificazione Fuffa Guru",
-      subtitle: "Create entertaining certificates for friends",
+      subtitle: "The first step to Dubai starts here",
       disclaimer: "NOT A REAL CERTIFICATE — FOR ENTERTAINMENT ONLY / NOT AN OFFICIAL DOCUMENT",
       recipientName: "Recipient Name",
       recipientEmail: "Recipient Email",
